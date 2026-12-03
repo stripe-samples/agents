@@ -130,6 +130,9 @@ jobs:
       - name: Typecheck
         run: pnpm typecheck
 
+      - name: Test
+        run: pnpm test
+
       - name: Build
         env:
           # Config validation only; these checks do not call the Link API.

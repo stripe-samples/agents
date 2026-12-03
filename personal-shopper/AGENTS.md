@@ -8,6 +8,10 @@ The Link integration is mounted in `agent/extensions/link.ts`. Its tools and ski
 come from `@stripe/link-integrations-eve`; read that package's README before changing
 the mount or authorization. Preserve its default purchase approval policy.
 
-Keep Eve and the Link extension compatible. Link `0.3.9` is built with Eve
-`0.79.0` and requires tool contract v88. Check the extension's generated
-compatibility metadata and build the sample when upgrading either package.
+Keep Eve and the Link extension compatible. Link `0.6.0` is built with Eve
+`1.0.0-rc.5` and requires Eve 1.x. Check the extension's generated compatibility
+metadata and build the sample when upgrading either package.
+
+Kernel uses a direct MCP connection in `agent/connections/kernel.ts` because the
+published Kernel extension has an incompatible pre-1.0 manifest. Preserve its
+tool allowlist and the browser guidance in `agent/skills/kernel-browse/`.

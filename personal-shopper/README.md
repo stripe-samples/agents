@@ -41,7 +41,17 @@ Enter a shopping request or wallet question in the terminal UI. For purchases, f
 ```bash
 pnpm lint
 pnpm typecheck
+pnpm test
 pnpm build
 ```
 
 Run `pnpm format` to apply Biome formatting and safe lint fixes.
+
+This sample uses Eve 1.0 and the compatible Link 0.6 extension. Kernel connects
+directly through `agent/connections/kernel.ts`; its published Eve extension still
+uses the older extension format. The local `kernel-browse` skill preserves the
+browser workflow and is adapted from `@onkernel/eve-extension` 0.1.4 (see its
+included MIT license).
+
+When upgrading from Eve 0.79, finish existing conversations and start new ones
+after the upgrade; sessions from that version cannot migrate to Eve 1.0.
