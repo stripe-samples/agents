@@ -19,6 +19,7 @@
       "trailingCommas": "all"
     }
   },
+  "markdown": { "parser": { "frontmatter": true } },
   "linter": {
     "enabled": true,
     "rules": { "preset": "recommended" }
