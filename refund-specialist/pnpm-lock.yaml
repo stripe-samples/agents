@@ -18,8 +18,8 @@ importers:
         specifier: ^3.1.0
         version: 3.1.0(ai@7.0.122(zod@4.6.5))(zod@4.6.5)
       '@vercel/connect':
-        specifier: 2.9.2
-        version: 2.9.2(ai@7.0.122(zod@4.6.5))(eve@0.70.0(ai@7.0.122(zod@4.6.5))(just-bash@3.6.0))
+        specifier: 3.0.4
+        version: 3.0.4(ai@7.0.122(zod@4.6.5))(eve@0.70.0(ai@7.0.122(zod@4.6.5))(just-bash@3.6.0))
       ai:
         specifier: ^7.0.122
         version: 7.0.122(zod@4.6.5)
@@ -391,15 +391,16 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@vercel/cli-config@0.4.0':
-    resolution: {integrity: sha512-7+DnWjfcHA/u2FjiPMknhlqZFmJZZq1qS5ziIxNH+3zNBo2U4NQjkJABKDGMZlLBlBLK94RXuA2dceC4SCFumA==}
+  '@vercel/cli-config@0.6.1':
+    resolution: {integrity: sha512-2hW9CjHi0Ry+94F6BKIqVJg3s5X9Pe80AOHns3lNHaM3R/GLh5xVsOi0sY2uo97Vd6F50OmKaYKYt12BdMF5Ww==}
 
-  '@vercel/cli-exec@1.0.1':
-    resolution: {integrity: sha512-g9XerViJ/paZujufXYcu5XYI2vU2rtB4sgdpjUHde5RnOkdmpu0ngH46LCFGHoPXO/C+qDPSczIHIRN+8Q2YKQ==}
-    engines: {node: '>= 18'}
+  '@vercel/cli-exec@2.0.2':
+    resolution: {integrity: sha512-aHF6cO0yruJlX3qAQ3PvPMmOE089gIeWCMFmfqSXOpFPtBaHkh8Tdf2+k7dFDW8qzjWNpG9i7vFNrsYO2m8ywA==}
+    engines: {node: '>= 22'}
 
-  '@vercel/connect@2.9.2':
-    resolution: {integrity: sha512-DNIjkJQMQL6sWeQNaPwJWOML6Biejdjl84vEuFtM2Nn1ANeACFw/FgZLDl9Gf0gmhHuQCIvZ5rK3KKpreFUzjA==}
+  '@vercel/connect@3.0.4':
+    resolution: {integrity: sha512-+hIWdvHHhIUthne5Q8o/FdcA7AiCeSrD9HOXvrZxnRt7p8cfb9CqlUdMUbBiF3mEM1cGR8cYOdxH3uOlTJSGyA==}
+    engines: {node: '>= 22'}
     peerDependencies:
       '@ai-sdk/mcp': ^1 || ^2
       '@auth/core': '>=0.41.3'
@@ -424,13 +425,17 @@ packages:
       eve:
         optional: true
 
+  '@vercel/oidc-verify@1.0.2':
+    resolution: {integrity: sha512-Rwws1yZjVQvDpVJzHQPcAJdAVlhLOZIF4+nbhczKa+DXv013UD+mf8IYkKYyxaCjMgd/mhAD1w27fsyv7QwsTA==}
+    engines: {node: '>= 22'}
+
   '@vercel/oidc@3.2.0':
     resolution: {integrity: sha512-UycprH3T6n3jH0k44NHMa7pnFHGu/N05MjojYr+Mc6I7obkoLIJujSWwin1pCvdy/eOxrI/l3uDLQsmcrOb4ug==}
     engines: {node: '>= 20'}
 
-  '@vercel/oidc@4.0.9':
-    resolution: {integrity: sha512-LBNEPlKHv3ZAhOX2Dcj1hrxdmqYrdzxukGltouKbyjU8IeJvAFSuOHn5X0ZWg0qG2huANcgrHAb03giWeUyubQ==}
-    engines: {node: '>= 20'}
+  '@vercel/oidc@6.0.4':
+    resolution: {integrity: sha512-hB5/ECra9GkJ4hVlw4aAglLe5B6HTMBcRAJqGUmWD3SoEuSksrKwjajAmnWguNPxMMioMuXN2H6rFlahV4AcaQ==}
+    engines: {node: '>= 22'}
 
   '@workflow/serde@4.1.0':
     resolution: {integrity: sha512-pav4F2BoirECWR7Nf1TKt+2eETcBj7jj4cBefQ8VXQCA6NPkaKeLfj/zMgi+3zYV5ZIBT4GuUiphsj0/b9hPQQ==}
@@ -464,8 +469,8 @@ packages:
     resolution: {integrity: sha512-5IKcdX0nnYavi6G7TtOhwkYzyjfJlatbjMjuLSfE2kYT5pMDOilZ4OvMhi637CcDICTmz3wARPoyhqyX1Y+XvA==}
     engines: {node: ^14.18.0 || >=16.10.0}
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.2:
+    resolution: {integrity: sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg==}
     engines: {node: '>= 8'}
 
   crossws@0.4.12:
@@ -1120,29 +1125,33 @@ snapshots:
   '@typescript/typescript-win32-x64@7.0.2':
     optional: true
 
-  '@vercel/cli-config@0.4.0':
+  '@vercel/cli-config@0.6.1':
     dependencies:
       xdg-app-paths: 5.1.0
       zod: 4.6.7
 
-  '@vercel/cli-exec@1.0.1':
+  '@vercel/cli-exec@2.0.2':
     dependencies:
       execa: 5.1.1
 
-  '@vercel/connect@2.9.2(ai@7.0.122(zod@4.6.5))(eve@0.70.0(ai@7.0.122(zod@4.6.5))(just-bash@3.6.0))':
+  '@vercel/connect@3.0.4(ai@7.0.122(zod@4.6.5))(eve@0.70.0(ai@7.0.122(zod@4.6.5))(just-bash@3.6.0))':
     dependencies:
-      '@vercel/oidc': 4.0.9
+      '@vercel/oidc': 6.0.4
+      '@vercel/oidc-verify': 1.0.2
     optionalDependencies:
       ai: 7.0.122(zod@4.6.5)
       eve: 0.70.0(ai@7.0.122(zod@4.6.5))(just-bash@3.6.0)
 
+  '@vercel/oidc-verify@1.0.2':
+    dependencies:
+      jose: 5.10.0
+
   '@vercel/oidc@3.2.0': {}
 
-  '@vercel/oidc@4.0.9':
+  '@vercel/oidc@6.0.4':
     dependencies:
-      '@vercel/cli-config': 0.4.0
-      '@vercel/cli-exec': 1.0.1
-      jose: 5.10.0
+      '@vercel/cli-config': 0.6.1
+      '@vercel/cli-exec': 2.0.2
 
   '@workflow/serde@4.1.0': {}
 
@@ -1178,7 +1187,7 @@ snapshots:
 
   consola@3.4.2: {}
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.2:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -1231,7 +1240,7 @@ snapshots:
 
   execa@5.1.1:
     dependencies:
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.2
       get-stream: 6.0.1
       human-signals: 2.1.0
       is-stream: 2.0.1
